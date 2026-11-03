@@ -288,7 +288,7 @@ void loadSampleData(BinarySearchTree& tree, const std::string& filePath) {
     std::cout << "Da nap " << loaded << " san pham, bo qua " << skipped << " dong.\n";
 }
 
-// ===================== Giao diện dòng lệnh =====================
+// Giao diện dòng lệnh
 
 // Hiện lời nhắc và đọc một dòng; false khi hết dữ liệu nhập (EOF)
 bool readLine(const std::string& prompt, std::string& line) {

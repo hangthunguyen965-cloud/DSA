@@ -16,7 +16,7 @@ Boyer-Moore (Bad Character).
 
 ## 3. Cấu trúc thư mục
 ```
-transaction_alerts/
+TransactionAlerts/
 ├── TransactionAlerts.cpp
 ├── readme.md
 ├── data/
