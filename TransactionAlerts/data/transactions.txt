@@ -1,0 +1,17 @@
+transaction_id|timestamp|status|message
+TXN0001|2026-10-30 08:00:01|SUCCESS|Chuyen khoan hoan tat
+TXN0002|2026-10-30 08:01:10|FAILED|Timeout khi ket noi he thong thanh toan
+TXN0003|2026-10-30 08:02:20|SUCCESS|Chuyen khoan thanh cong
+TXN0004|2026-10-30 08:03:40|FAILED|Invalid account number tu ngan hang nhan
+TXN0005|2026-10-30 08:04:50|PENDING|Dang cho doi tac phan hoi
+TXN0006|2026-10-30 08:05:00|FAILED|Timeout va retry khong thanh cong
+TXN0007|2026-10-30 08:06:05|SUCCESS|Timeout truoc do da duoc khac phuc
+TXN0008|2026-10-30 08:07:10|FAILED|Duplicate transaction detected
+TXN0009|2026-10-30 08:08:12|FAILED|Invalid currency for beneficiary
+TXN0010|2026-10-30 08:09:14|SUCCESS|Giao dich thanh cong
+TXN0011|2026-10-30 08:10:16|FAILED|Timeout from switch; retry scheduled
+TXN0012|2026-10-30 08:11:20|FAILED|Duplicate request due to retry
+TXN0013|2026-10-30 08:12:24|PENDING|Invalid account data needs review
+TXN0014|2026-10-30 08:13:25|FAILED|System unavailable due to timeout
+TXN0015|2026-10-30 08:14:28|FAILED|Timeout timeout repeated in gateway
+TXN0016|2026-10-30 08:15:30|SUCCESS|Reconciliation complete
