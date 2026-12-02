@@ -131,7 +131,7 @@ void bruteForceAll(const string& text, const string& pattern,
     }
 }
 
-// Boyer-Moore ban Bad Character (chua co Good Suffix)
+// Boyer-Moore ban Bad Character 
 void boyerMooreAll(const string& text, const string& pattern,
                    vector<int>& positions, long long& comparisons) {
     positions.clear();
@@ -161,7 +161,7 @@ void boyerMooreAll(const string& text, const string& pattern,
         }
     }
 }
-
+//Boyer-Moore ban good suffix
 // Quy tac thu tu: priority tang dan, sau do transactionId tang dan
 bool isBefore(const AlertRow& a, const AlertRow& b) {
     if (a.priority != b.priority) return a.priority < b.priority;
